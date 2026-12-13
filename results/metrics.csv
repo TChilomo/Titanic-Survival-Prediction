@@ -1,0 +1,6 @@
+Model,Holdout accuracy,CV accuracy,CV SD,CV precision,CV recall,CV F1
+Gradient Boosting,79.33,84.28,2.74,83.09,74.26,78.41
+Random Forest,79.33,83.72,1.30,84.13,71.06,77.01
+XGBoost,79.33,83.61,2.93,82.49,72.80,77.30
+Decision Tree,74.86,80.58,2.59,79.44,67.82,72.71
+Logistic Regression,81.01,79.24,2.26,73.76,71.32,72.44
